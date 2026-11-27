@@ -1,8 +1,25 @@
 # Sistema de Biblioteca
 
-Para operar o banco pelo navegador, consulte a [documentação do frontend da biblioteca](frontend/README.md). A interface utiliza o mesmo volume e as credenciais do `.env` da raiz.
-
 Trabalho da disciplina de Modelagem de Banco de Dados do curso de Engenharia de Software.
+
+## Objetivo
+
+Organizar o acervo e os empréstimos de uma biblioteca para responder a perguntas do dia a dia: ainda há uma cópia disponível deste livro? Quem retirou determinado exemplar e qual é o prazo de devolução?
+
+## Contribuições da equipe
+
+| Integrante | Contribuição |
+|---|---|
+| Maria Clara Alfrêdo França dos Santos | Elaborou o diagrama entidade-relacionamento (DER) e Diagrama Lógico-Relacional no brModelo. |
+| Samuel Tavares do Nascimento Vieira | Elaborou o [dicionário de dados](#dicionário-de-dados), descrevendo os atributos de cada tabela. |
+| Mayra Amaral de Miranda Cunha | Definiu o [esquema relacional do banco de dados](#esquema-relacional) e escreveu o [script de criação das tabelas (DDL)](sql/01-schema.sql). |
+| Ana Victória Pereira Santos | Elaborou o relatório do projeto em PDF. |
+
+## Evidências
+
+- [Estrutura do banco](sql/01-schema.sql): a tabela `Emprestimo` vincula o leitor ao exemplar retirado e registra as datas de retirada e de devolução prevista.
+- [Dados de demonstração](sql/02-seed.sql): o livro *Sistemas de banco de dados* tem dois exemplares na carga inicial. O de número 104 está emprestado, enquanto o 111 está disponível.
+- [Guia da interface](frontend/README.md): traz as instruções para abrir a biblioteca no navegador e explorar os registros. A interface utiliza o mesmo volume e as credenciais do `.env` da raiz.
 
 ## Como rodar
 
